@@ -1,96 +1,359 @@
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
-<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en">
-	<head>
-		<meta http-equiv="content-type" content="text/html; charset=utf-8" />
-		<meta name="description" content="Home Page of Thomas C. P. Chau" />
-		<meta name="keywords" content="Thomas Chun Pong Chau, Thomas C. P. Chau, Thomas Chau, &#21608;&#20426;&#37030;, TPU, NPU, Tensor SoC, AI, Artificial intelligence, ML, Machine Learning, Reconfigurable computing, field programmable gate array, FPGA, Google, Samsung, Intel, Altera, Custom Computing, Department of Computing, Imperial College London" />
-		<meta name="author" content="Thomas Chun Pong Chau" />
-		<link rel="stylesheet" type="text/css" href="cpchau.css" media="screen,projection" />
-		<title>Thomas C. P. Chau</title>
-		<script src="https://kit.fontawesome.com/a2ae40b2c6.js" crossorigin="anonymous"></script>
-		<script type="text/javascript">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="author" content="Thomas Chun Pong Chau" />
+  <meta name="description" content="Home Page of Thomas C. P. Chau — NPU Architect at Intel, ML Hardware & ISA Design" />
+  <title>Thomas C. P. Chau — NPU Architect &amp; Researcher</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="site-header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-name">Thomas C. P. Chau</span>
+        <span class="brand-cn">周俊邦</span>
+      </a>
 
-			var _gaq = _gaq || [];
-			_gaq.push(['_setAccount', 'UA-19664380-4']);
-			_gaq.push(['_trackPageview']);
+      <nav class="nav-group" aria-label="Primary pages">
+        <a class="nav-tab active" href="index.html" aria-current="page">About Me</a>
+        <a class="nav-tab" href="publications.html">Publications</a>
+      </nav>
 
-			(function() {
-			 var ga = document.createElement('script'); ga.type = 'text/javascript'; ga.async = true;
-			 ga.src = ('https:' == document.location.protocol ? 'https://ssl' : 'http://www') + '.google-analytics.com/ga.js';
-			 var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(ga, s);
-			 })();
+      <div class="header-socials" aria-label="External profiles">
+        <a class="icon-link" href="mailto:thomasccp@msn.com" title="Email" aria-label="Email">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+        </a>
+        <a class="icon-link" href="https://github.com/thomasccp" target="_blank" rel="noopener noreferrer" title="GitHub" aria-label="GitHub">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+        </a>
+        <a class="icon-link" href="https://www.linkedin.com/in/thomasccp" target="_blank" rel="noopener noreferrer" title="LinkedIn" aria-label="LinkedIn">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
+        </a>
+        <a class="icon-link" href="https://scholar.google.com/citations?user=S1ijDzAAAAAJ" target="_blank" rel="noopener noreferrer" title="Google Scholar" aria-label="Google Scholar">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+        </a>
+      </div>
+    </div>
+  </header>
 
-</script>
-	 </head>
+  <main class="container">
+    <div class="hero-card">
+      <div class="hero-banner-wrap">
+        <img
+          class="hero-banner-img"
+          src="img/skyline-banner.jpg"
+          alt="Minimalist architectural illustration blending London, San Francisco, and Hong Kong skylines"
+        />
+        <div class="hero-banner-overlay" aria-hidden="true"></div>
+        <div class="skyline-caption">
+          <span>London</span>
+          <span aria-hidden="true">·</span>
+          <span>San Francisco</span>
+          <span aria-hidden="true">·</span>
+          <span>Hong Kong</span>
+        </div>
+      </div>
 
-	 <body>
-		 <div id="wrap">
+      <div class="hero-body">
+        <div class="hero-profile">
+          <div class="avatar-wrap">
+            <img id="profilePhoto" class="avatar-img" src="img/me24.jpg" alt="Thomas Chun Pong Chau" />
+            <div id="avatarFallback" class="avatar-fallback" aria-hidden="true">TC</div>
+          </div>
+          <div class="hero-text">
+            <h1>Thomas Chun Pong Chau</h1>
+            <p class="hero-role">
+              <strong>NPU Architect at Intel</strong> · Machine Learning Hardware &amp; ISA Design
+            </p>
+            <div class="hero-badges">
+              <span class="badge badge-accent">10+ Years in AI Silicon &amp; Research</span>
+              <span class="badge">PhD, Imperial College London</span>
+              <span class="badge badge-warm">30+ Publications &amp; Patents</span>
+            </div>
+          </div>
+        </div>
 
-			 <div id="header">
-				 <h1><a href="index.html">Thomas Chun Pong CHAU</a></h1>
-			 </div>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="publications.html">Explore Publications</a>
+          <button type="button" class="btn" id="copyEmailBtn">Copy Email</button>
+        </div>
+      </div>
+    </div>
 
-			 <img id="frontphoto" src="img/header.jpg" width="760" height="272" alt="London skyline" />
+    <div class="city-grid" aria-label="Hong Kong, London, and San Francisco journey">
+      <article class="city-card">
+        <div class="city-kicker">
+          <span>01 · Roots &amp; Foundations</span>
+          <span>HKG</span>
+        </div>
+        <h2 class="city-title">Hong Kong</h2>
+        <p class="city-desc">
+          Born and educated in Hong Kong, earning my BEng and MPhil in Computer Science &amp; Engineering at CUHK and honored as a Croucher Scholar.
+        </p>
+      </article>
 
-			 <div id="leftside">
-				 <h2 class="hide">Menu:</h2>
+      <article class="city-card">
+        <div class="city-kicker">
+          <span>02 · Research &amp; Craft</span>
+          <span>LDN / CBG</span>
+        </div>
+        <h2 class="city-title">London &amp; UK</h2>
+        <p class="city-desc">
+          Completed my PhD in Computing at Imperial College London on a full scholarship, followed by hardware &amp; AI co-design across Samsung AI Centre Cambridge, Altera/Intel, and ARM.
+        </p>
+      </article>
 
-				 <ul class="avmenu">
-					 <li><a class="current" href="index.html">About Me</a></li>
-					 <li><a href="publications.html">Publications</a></li>
-				 </ul>
-			 </div>
+      <article class="city-card">
+        <div class="city-kicker">
+          <span>03 · Next-Gen AI Silicon</span>
+          <span>SFO</span>
+        </div>
+        <h2 class="city-title">San Francisco</h2>
+        <p class="city-desc">
+          Architecting next-generation neural accelerators in the Bay Area—currently an NPU Architect at Intel, after defining on-device TPU architectures and ISAs at Google.
+        </p>
+      </article>
+    </div>
 
-			 <div id="rightside">
-				 <p style="text-align:center"><img src="img/me24.jpg" width="141" height="174" alt="Thomas Chau" class="center"></p>
-				 <p style="text-align:center"><img src="img/name.jpg" width="98" height="36" alt="Thomas Chau" class="center"></p>
-				 <p style="text-align:center">
-				 <a href="mailto:thomasccp@msn.com" target="_blank"><span title="Email"><i class="fa-solid fa-envelope fa-2x"></i></span></a>&nbsp;
-				 <a href="https://github.com/thomasccp" target="_blank"><span title="GitHub"><i class="fa-brands fa-github fa-2x"></i></span></a>&nbsp;
-				 <a href="https://www.linkedin.com/in/thomasccp" target="_blank"><span title="LinkedIn"><i class="fa-brands fa-linkedin fa-2x"></i></span></a>&nbsp;
-				 <a href="https://scholar.google.com/citations?user=S1ijDzAAAAAJ" target="_blank"><span title="Google Scholar"><i class="fa-brands fa-google fa-2x"></i></span></a></p>
-				 <! Linkedin>
-	</div>
+    <div class="content-grid">
+      <div>
+        <article class="card">
+          <p class="section-kicker">Biography</p>
+          <h2 class="section-title">Bridging Machine Learning &amp; Silicon Architecture</h2>
+          <div class="prose">
+            <p>
+              I am an <strong>NPU Architect at Intel</strong>, designing next-generation neural processing architectures that bring efficient machine learning to real-world systems. With over a decade of experience spanning industry and academia, my work sits at the intersection of hardware architecture, instruction set design, and algorithm-hardware co-design.
+            </p>
+            <p>
+              Prior to returning to Intel, I was a <strong>TPU Architect at Google</strong>, where I defined next-generation machine learning accelerator architectures and ISAs for on-device AI workloads. Earlier, I led NPU architecture and ISA development at the AI silicon startup <strong>Neubla</strong>, and served as a Senior Research Scientist at the <strong>Samsung AI Centre in Cambridge</strong> focusing on deep neural network and hardware co-design. My career began with roles at <strong>Altera/Intel</strong> and in the Research &amp; Development Department of <strong>ARM</strong>.
+            </p>
+            <p>
+              I earned my <strong>PhD in Computing from Imperial College London</strong> in 2014 on a full scholarship under the supervision of Professor Wayne Luk, after completing my <strong>BEng (2008)</strong> and <strong>MPhil (2010)</strong> in Computer Science and Engineering at <strong>The Chinese University of Hong Kong</strong>. My doctoral research explored FPGA acceleration for sequential Monte Carlo methods (particle filters) and real-time proximity queries.
+            </p>
+          </div>
+        </article>
 
-	<div id="content">
-		<p>&nbsp;</p>		<h3>Highlights</h3>
-		<ul>
-		<li>10+ years of experience in both industry and academia, specialised in hardware architecture design for machine learning.</li>
-		<li>Googler, ex-Samsung, ex-Intel.</li>
-		<li>PhD from Imperial College London, with full scholarship.</li>
-		<li>Author of over 30 publications and patents.</li>
-		<li>Serving as member of program committees (FCCM, ASAP, and PACT), program chair (ARC 2022) and reviewer (NeurIPS, ICLR, ICML, AAAI, TCAS, and TOMPECS).</li>
-		</ul>
-		<p align="justify">I am currently a TPU architect at <a href="https://about.google/" target="_blank">Google</a>, where I define the next-generation machine learning accelerator architecture and ISA for on-device machine learning applications. Previously, I was an NPU architect at the startup Neubla, leading the architectural and ISA development. Before that, I served as a senior research scientist at <a href="https://research.samsung.com/aicenter_cambridge" target="_blank">Samsung AI Centre</a> in Cambridge, focusing on the co-design of hardware and deep neural networks. My earlier experience includes roles at <a href="https://www.intel.com/content/www/us/en/products/programmable.html" target="_blank">Altera/Intel</a> and in the Research and Development Department of <a href="http://www.arm.com/" target="_blank">ARM</a>.</p>
-		<p align="justify">I obtained my PhD in <a href="http://www3.imperial.ac.uk/computing" target="_blank">Computing</a> at <a href="http://www.imperial.ac.uk" target="_blank">Imperial College London</a> in 2014, under the supervision of <a href="http://www.doc.ic.ac.uk/~wl/" target="_blank">Professor Wayne Luk</a>. Before that, I received my BEng and MPhil degrees in <a href="http://www.cse.cuhk.edu.hk/" target="_blank">Computer Science and Engineering</a> from <a href="http://www.cuhk.edu.hk/" target="_blank">the Chinese University of Hong Kong</a>, in 2008 and 2010, respectively. My research was about FPGA acceleration of sequential Monte Carlo method (particle filter) and Proximity Query process. See my <a href="publications.html">publications</a>, <a href="https://dblp.org/pid/18/5848.html" target="_blank">DBLP list</a> and <a href="http://scholar.google.com/citations?user=S1ijDzAAAAAJ" target="_blank">Google Scholar Citations</a>  for details.</p>
-		<p align="justify">&nbsp;</p>
-        <h3>Specialties</h3>
-		<ul>
-			<li>Hardware architecture for machine learning</li>
-			<li>Hardware-aware neural architecture design</li>
-			<li>Embedded real-time control applications in industrial, automotive and energy industries</li>
-		</ul>
-		<p>&nbsp;</p>
-		<h3>More about me</h3>
-		<ul>
-			<li>A <a href="http://www.croucher.org.hk" target="_blank">Croucher Scholar</a> (<a href="http://projects.croucher.org.hk/news/engineering-safety" target="_blank">My interview article</a>).</li>
-			<li>Running <a href="http://www.alumni.cuhk.edu.hk/cuhkaauk/" target="_blank">The Chinese University of Hong Kong Alumni Association, UK</a>.</li>
-			<li>Love basketball and <a href="https://www.bemilitaryfit.com" target="_blank">outdoor fitness training</a>.</li>
-		</ul>
-		<p>&nbsp;</p>
-		<h3>About my Chinese name</h3>		<ul>		
-		<li>Written: &#21608;&#20426;&#37030;</li>
-		<li>Cantonese Romanisation: <a href="mp3/cpc_cantonese.mp3" target="_blank">Chau Chun Pong</a></li>
-		<li>Mandarin Romanisation: <a href="mp3/cpc_mandarin.mp3" target="_blank">Zhou<sup>1</sup> Jun<sup>4</sup> Bang<sup>1</sup></a></li>				</ul>
-		<br>
-		*In Chinese naming order, the family name comes first, followed by the given name.
-		<p>&nbsp;</p>
-	</div>
+        <article class="card">
+          <p class="section-kicker">Focus Areas</p>
+          <h2 class="section-title">Core Specialties</h2>
+          <div class="specialty-list">
+            <div class="specialty-item">
+              <h3>Hardware Architecture for Machine Learning</h3>
+              <p>Designing NPU and TPU microarchitectures, custom instruction set architectures (ISAs), and high-efficiency accelerators for on-device and edge AI workloads.</p>
+            </div>
+            <div class="specialty-item">
+              <h3>Hardware-Aware Neural Architecture Design</h3>
+              <p>Co-designing deep neural networks and their target silicon using neural architecture search (NAS), latency prediction, and structured sparsity.</p>
+            </div>
+            <div class="specialty-item">
+              <h3>Embedded Real-Time Control Systems</h3>
+              <p>Applying FPGA and heterogeneous reconfigurable computing to deterministic real-time control across industrial, automotive, and energy applications.</p>
+            </div>
+          </div>
+        </article>
 
-	<div id="footer">
-		Original design by <a href="http://andreasviklund.com/">Andreas Viklund</a></p>
-	</div>
+        <article class="card">
+          <p class="section-kicker">Community &amp; Life</p>
+          <h2 class="section-title">Beyond Silicon</h2>
+          <div class="prose">
+            <p>
+              I am a proud <strong>Croucher Scholar</strong> and have helped lead <strong>The Chinese University of Hong Kong Alumni Association, UK</strong>, staying closely connected to the Hong Kong, London, and San Francisco communities. Outside of engineering, you will usually find me on a basketball court or out for outdoor fitness training.
+            </p>
+          </div>
+        </article>
+      </div>
 
-</div>
+      <aside>
+        <div class="card">
+          <p class="section-kicker">Experience</p>
+          <h2 class="section-title">Career Path</h2>
+          <ul class="timeline">
+            <li class="timeline-item current">
+              <div class="timeline-org">
+                <span>Intel</span>
+                <span class="timeline-loc">San Francisco · Present</span>
+              </div>
+              <div class="timeline-role">NPU Architect</div>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-org">
+                <span>Google</span>
+                <span class="timeline-loc">San Francisco</span>
+              </div>
+              <div class="timeline-role">TPU Architect · On-device ML &amp; ISA</div>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-org">
+                <span>Neubla</span>
+                <span class="timeline-loc">UK</span>
+              </div>
+              <div class="timeline-role">NPU Architect · Architecture &amp; ISA Lead</div>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-org">
+                <span>Samsung AI Centre</span>
+                <span class="timeline-loc">Cambridge, UK</span>
+              </div>
+              <div class="timeline-role">Senior Research Scientist · HW/DNN Co-Design</div>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-org">
+                <span>Altera / Intel &amp; ARM R&amp;D</span>
+                <span class="timeline-loc">UK</span>
+              </div>
+              <div class="timeline-role">FPGA &amp; Hardware Architecture Roles</div>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-org">
+                <span>Imperial College London</span>
+                <span class="timeline-loc">PhD 2014</span>
+              </div>
+              <div class="timeline-role">Department of Computing (Full Scholarship)</div>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-org">
+                <span>CUHK</span>
+                <span class="timeline-loc">BEng '08 · MPhil '10</span>
+              </div>
+              <div class="timeline-role">Computer Science &amp; Engineering, Hong Kong</div>
+            </li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <p class="section-kicker">Service</p>
+          <h2 class="section-title">Academic &amp; Community Service</h2>
+          <p class="service-desc">Program Committee &amp; Conference / Journal Reviewer (alphabetical):</p>
+          <div class="tag-cloud">
+            <span class="mini-tag">AAAI</span>
+            <span class="mini-tag mini-tag-highlight">ARC (PC; Chair 2022)</span>
+            <span class="mini-tag">ASAP</span>
+            <span class="mini-tag">DATE</span>
+            <span class="mini-tag">FCCM</span>
+            <span class="mini-tag">FPT</span>
+            <span class="mini-tag">ICLR</span>
+            <span class="mini-tag">ICML</span>
+            <span class="mini-tag">NeurIPS</span>
+            <span class="mini-tag">PACT</span>
+            <span class="mini-tag">TCAS</span>
+            <span class="mini-tag">TOMPECS</span>
+          </div>
+          <div style="margin-top:16px;padding-top:14px;border-top:1px solid var(--border);">
+            <p class="service-desc" style="margin-bottom:4px;font-weight:600;color:var(--text-primary);">Educational Advisory</p>
+            <p class="service-desc" style="margin-bottom:0;">STEM &amp; AI Advisor, <strong>SKH Lam Woo Memorial Secondary School</strong></p>
+          </div>
+        </div>
+
+        <div class="card">
+          <p class="section-kicker">Name &amp; Pronunciation</p>
+          <h2 class="section-title">About My Chinese Name</h2>
+          <div class="cn-name-display">
+            <div class="cn-chars">周俊邦</div>
+            <div class="cn-note">Family name first (Chau / Zhou), followed by given name.</div>
+          </div>
+          <div class="audio-row">
+            <button type="button" class="audio-btn" data-audio="mp3/cpc_cantonese.mp3">
+              <span>
+                <span class="audio-lang">Cantonese</span>
+                <span class="audio-roman">Chau Chun Pong</span>
+              </span>
+              <span class="audio-status" aria-hidden="true">▶ Listen</span>
+            </button>
+            <button type="button" class="audio-btn" data-audio="mp3/cpc_mandarin.mp3">
+              <span>
+                <span class="audio-lang">Mandarin</span>
+                <span class="audio-roman">Zhou1 Jun4 Bang1</span>
+              </span>
+              <span class="audio-status" aria-hidden="true">▶ Listen</span>
+            </button>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    Thomas Chun Pong Chau (周俊邦) · Hong Kong · London · San Francisco
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    (function () {
+      const toastEl = document.getElementById("toast");
+      let toastTimer = null;
+      function showToast(msg) {
+        toastEl.textContent = msg;
+        toastEl.classList.add("show");
+        if (toastTimer) clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => toastEl.classList.remove("show"), 2600);
+      }
+
+      const photo = document.getElementById("profilePhoto");
+      const fallback = document.getElementById("avatarFallback");
+      photo.addEventListener("error", () => {
+        photo.style.display = "none";
+        fallback.style.display = "flex";
+      });
+
+      document.getElementById("copyEmailBtn").addEventListener("click", () => {
+        const email = "thomasccp@msn.com";
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(email).then(
+            () => showToast("Copied thomasccp@msn.com to clipboard"),
+            () => showToast("Email: thomasccp@msn.com")
+          );
+        } else {
+          showToast("Email: thomasccp@msn.com");
+        }
+      });
+
+      let activeAudio = null;
+      let activeBtn = null;
+      function resetBtn(btn) {
+        if (!btn) return;
+        btn.classList.remove("playing");
+        const st = btn.querySelector(".audio-status");
+        if (st) st.textContent = "▶ Listen";
+      }
+
+      document.querySelectorAll(".audio-btn").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const src = btn.getAttribute("data-audio");
+          if (activeAudio) {
+            activeAudio.pause();
+            activeAudio.currentTime = 0;
+            const same = activeBtn === btn;
+            resetBtn(activeBtn);
+            activeAudio = null;
+            activeBtn = null;
+            if (same) return;
+          }
+          const audio = new Audio(src);
+          activeAudio = audio;
+          activeBtn = btn;
+          btn.classList.add("playing");
+          const st = btn.querySelector(".audio-status");
+          if (st) st.textContent = "■ Playing...";
+          audio.addEventListener("ended", () => {
+            resetBtn(btn);
+            activeAudio = null;
+            activeBtn = null;
+          });
+          audio.play().catch(() => {
+            resetBtn(btn);
+            activeAudio = null;
+            activeBtn = null;
+            showToast("Unable to play audio clip.");
+          });
+        });
+      });
+    })();
+  </script>
 </body>
 </html>
